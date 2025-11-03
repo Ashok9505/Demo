@@ -1,0 +1,101 @@
+/* ModuleScreen.css */
+
+.dashboard-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 25px 30px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.dashboard-container h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.dashboard-container p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.dashboard-container ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.dashboard-container ul li {
+  background-color: #007bff;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 5px;
+  text-align: center;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1.05rem;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+  user-select: none;
+}
+
+.dashboard-container ul li:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+.dashboard-container ul li:active {
+  transform: scale(0.97);
+  box-shadow: inset 0 0 5px rgba(0,0,0,0.2);
+}
+
+
+.dashboard-container ul li:hover {
+  background-color: #0056b3;
+  text-decoration: none;
+}
+.dashboard-container {
+  animation: fadeSlideIn 0.8s ease forwards;
+  opacity: 0; /* Start transparent */
+  transform: translateY(20px); /* Start slightly lower */
+}
+
+@keyframes fadeSlideIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+.dashboard-container ul li:nth-child(1) { animation-delay: 0.2s; }
+.dashboard-container ul li:nth-child(2) { animation-delay: 0.4s; }
+.dashboard-container ul li:nth-child(3) { animation-delay: 0.6s; }
+.dashboard-container ul li:nth-child(4) { animation-delay: 0.8s; }
+
+@keyframes staggerFade {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
+
+
+

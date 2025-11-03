@@ -1,0 +1,43 @@
+.get-image-container {
+    width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #f4f6f8;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+    font-family: sans-serif;
+}
+
+.get-image-container input {
+    padding: 8px 12px;
+    width: 80%;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.get-image-container button {
+    padding: 8px 18px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.get-image-container button:hover {
+    background-color: #0056b3;
+}
+
+.error-message {
+    color: red;
+    margin-top: 10px;
+}
+
+.image-display img {
+    margin-top: 20px;
+    max-width: 100%;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
